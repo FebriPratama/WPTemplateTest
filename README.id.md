@@ -6,7 +6,7 @@ Fresh Consultant 1.4.0 adalah tema WordPress klasik untuk katalog pelatihan, det
 
 ## Cara memasang
 
-1. Kloning repositori ini atau ambil folder `fresh-consultant` dari repositori.
+1. Kloning atau unduh repositori ini, lalu beri nama folder hasilnya `fresh-consultant`.
 2. Salin folder `fresh-consultant` ke `wp-content/themes/` pada instalasi WordPress. Pastikan berkas tema berada di `wp-content/themes/fresh-consultant/style.css`.
 3. Masuk ke dasbor WordPress sebagai administrator. Buka **Tampilan → Tema**, lalu aktifkan **Fresh Consultant**. Pada dasbor berbahasa Inggris, buka **Appearance → Themes**.
 4. Untuk menyiapkan tampilan berdasarkan desain referensi, buka **Tampilan → Konten contoh Fresh**, lalu klik **Pasang konten contoh**. Langkah ini menambahkan halaman, pos pelatihan, gambar, kategori, dan menu yang bisa diedit.
@@ -35,4 +35,4 @@ Fresh Consultant 1.4.0 adalah tema WordPress klasik untuk katalog pelatihan, det
 
 AI digunakan selama proses pengembangan. Situs yang dipasang berjalan dengan WordPress serta aset Bootstrap dan JavaScript lokal.
 
-Dokumentasi teknis tambahan ada di `README.md` dalam folder tema.
+[Dokumentasi teknis tambahan](README.en.md)

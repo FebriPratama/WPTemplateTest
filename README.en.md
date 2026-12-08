@@ -8,7 +8,7 @@ A classic PHP WordPress theme for the three supplied Fresh Consultant designs. T
 
 ## Installation
 
-1. Copy the `fresh-consultant` directory into `wp-content/themes/` in your WordPress installation, then activate **Fresh Consultant** under **Appearance → Themes**.
+1. Clone or download this repository, name the resulting directory `fresh-consultant`, and copy it into `wp-content/themes/`. Activate **Fresh Consultant** under **Appearance → Themes**.
 2. To reproduce the supplied layouts quickly, open **Appearance → Konten contoh Fresh** and select **Pasang konten contoh**. This adds editable pages, course posts, Media Library images, filter categories, and menus. It fills empty theme settings and assigns the catalog to the front page when a static front page is unassigned. On a fresh site, this takes the place of the default latest-posts home. Review and replace the sample material before publishing.
 3. In **Settings → Reading**, verify the static homepage and posts page. In **Appearance → Menus**, assign **Navigasi utama** and **Navigasi footer**. The primary menu supports one level of submenu links. The parent label remains a clickable link.
 4. In **Appearance → Customize → Site Identity**, choose a logo. Open the **Fresh Consultant** section to assign the contact and registration pages, footer identity and contact details, white logo, badges, social links, and the registration email recipient.
