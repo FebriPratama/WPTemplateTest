@@ -1,0 +1,81 @@
+.registration-page { background: var(--fresh-light); padding-block: clamp(2.5rem, 7.64vw, 6.875rem) clamp(3.5rem, 9.6vw, 8.625rem); }
+.registration-panel { border-radius: .8rem; overflow: hidden; background: white; }
+.registration-aside {
+	position: relative;
+	isolation: isolate;
+	min-height: 13rem;
+	background: linear-gradient(180deg, var(--fresh-dark), var(--fresh-primary));
+	color: white;
+}
+.registration-art { display: block; height: 100%; position: absolute; z-index: -2; inset: 0; object-fit: contain; object-position: right bottom; inset-inline-start: auto; width: min(58%, 20rem); mask-image: linear-gradient(90deg, transparent, #000 27%); }
+.registration-aside::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgb(0 13 39 / 55%), rgb(0 13 39 / 10%)); }
+.registration-aside-copy { padding: 1.6rem; max-width: 75%; }
+.registration-aside h1 { font-size: clamp(1.8rem, 2.25vw, 2.05rem); line-height: 1.35; margin: 0 0 .95rem; max-width: 18rem; }
+.registration-aside p { font-size: clamp(.95rem, 1.2vw, 1.14rem); margin-block-end: 0; }
+.registration-main { padding: 1.25rem 1rem 1.75rem; }
+.registration-main :is(h2, .registration-intro h2) { font-size: clamp(1.35rem, 1.7vw, 1.55rem); color: #111417; margin-block: 0 .75rem; }
+.registration-intro { margin-block-end: .75rem; }
+.training-enquiry { border-radius: 1rem; border: 1px solid #d7dce1; padding: clamp(1rem, 2.05vw, 1.85rem); }
+.registration-compact { display: grid; gap: 1.35rem; }
+.registration-field label { display: block; margin-bottom: .4rem; font-family: var(--fresh-heading); font-size: .85rem; font-weight: 650; color: #141517; }
+.required-mark { color: #b92b32; }
+.registration-field .form-control { min-height: 2.85rem; font-size: .875rem; padding: .65rem 1rem; border-color: #ced2d8; }
+.registration-field textarea.form-control { border-radius: 1.15rem; resize: vertical; }
+.registration-compact textarea.form-control { min-height: 2.85rem; border-radius: 1.425rem; }
+.registration-compact [name="course"]:not(:focus) { text-overflow: ellipsis; }
+.registration-wizard section + section { margin-block-start: 1.6rem; }
+.registration-wizard h3 {
+	color: var(--fresh-primary);
+	border-block-end: 1px solid #cdd2da;
+	padding-block-end: .65rem;
+	margin: 0 0 1.4rem;
+	font-size: 1.125rem;
+}
+.wizard-progress { margin-block: .55rem clamp(1.6rem, 3vw, 2.7rem); }
+.wizard-bars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.35rem, 1.05vw, .95rem); }
+.wizard-bars span { height: .325rem; border-radius: .5rem; background: #e2e2e2; }
+.wizard-bars .is-complete { background: #14bd58; }
+.wizard-progress-label { display: flex; justify-content: space-between; gap: 1rem; color: var(--fresh-subtle); font-size: .875rem; margin-block-start: .65rem; }
+.wizard-fields { display: grid; gap: clamp(1rem, 1.65vw, 1.5rem); }
+.wizard-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-block-start: clamp(1.5rem, 2.8vw, 2.5rem); }
+.wizard-actions button { display: inline-flex; align-items: center; gap: .55rem; }
+.wizard-actions :is([data-wizard-next], [data-wizard-submit]) { margin-inline-start: auto; }
+.wizard-actions svg { width: .875rem; height: .875rem; }
+.wizard-summary { display: grid; gap: .65rem 1.25rem; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+.wizard-summary div { padding: .75rem; border-radius: .5rem; background: var(--fresh-light); }
+.wizard-summary dd { margin: .25rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (min-width: 576px) {
+	.registration-main { padding: 2rem 1.5rem; }
+	.wizard-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.wizard-field-wide { grid-column: 1 / -1; }
+}
+@media (min-width: 992px) {
+	.registration-panel { min-height: 33.125rem; }
+	.registration-panel > .registration-aside { width: 29.5%; }
+	.registration-panel > .registration-main { width: 70.5%; padding: clamp(2rem, 3.4vw, 3.125rem) 1.5rem 2rem; }
+	.registration-aside::after { display: none; }
+	.registration-aside-copy { max-width: none; }
+	.registration-art { width: 100%; inset-inline-start: 0; object-fit: cover; object-position: center bottom; mask-image: none; }
+}
+
+
+.registration-field-error {
+	margin: .45rem .45rem 0;
+	color: #a52834;
+	font-size: .85rem;
+	line-height: 1.4;
+}
+.registration-field [aria-invalid="true"] { border-color: #a52834; }
+.registration-status { display: flex; align-items: flex-start; gap: .65rem; }
+.registration-status p { margin: 0; }
+.registration-status svg { width: 1.125rem; height: 1.125rem; }
+.registration-status:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+	.wizard-step-enter, .registration-status { animation: fresh-form-enter 180ms ease-out both; }
+	.wizard-bars span { transition: background-color 160ms ease-out; }
+}
+@keyframes fresh-form-enter {
+	from { opacity: .65; transform: translateY(.25rem); }
+	to { opacity: 1; transform: translateY(0); }
+}

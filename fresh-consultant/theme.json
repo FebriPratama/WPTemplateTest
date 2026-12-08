@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": { "contentSize": "760px", "wideSize": "1100px" },
+    "color": {
+      "palette": [
+        {"slug":"blue","color":"#1b4da0","name":"Biru"},
+        {"slug":"navy","color":"#041027","name":"Biru tua"},
+        {"slug":"ice","color":"#e7edf7","name":"Biru muda"},
+        {"slug":"light","color":"#f8fafc","name":"Latar terang"},
+        {"slug":"white","color":"#ffffff","name":"Putih"}
+      ]
+    }
+  }
+}
